@@ -1,4 +1,4 @@
-//.
+//for test pr FSEhw7
 export type StudentID = number;
 export type Student = { studentID: number; studentName: string };
 export type Course = string;
